@@ -1,0 +1,1 @@
+My goal is to combine my technical skills and entrepreneurial spirit to build a web development business that provides affordable, user-friendly websites for local small businesses, nonprofits, and churches that need a modern online presence.
