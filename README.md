@@ -133,7 +133,7 @@ check-in workflow.
 - Technical Documentation
 - Java Application Planning
 
-[Pet BAG System Design](Pet-Bag-System)
+[View Project](Pet-Bag-System)
 
 
 
