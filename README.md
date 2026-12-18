@@ -97,21 +97,45 @@ rescue animals and service animal reservations.
 
 ---
 
-## 4. Pet Bag System
+[Pet BAG System Design](Pet-Bag-System)
+## 4. Pet BAG System Design
 
-An additional programming project completed
-during my software development coursework.
+A software design project focused on planning
+a pet boarding management application.
 
-### Project Overview
-Project description coming soon.
+The project demonstrates the use of pseudocode,
+flowcharts, and object-oriented programming
+principles to design a structured pet
+check-in workflow.
 
-### Skills Demonstrated
-To be documented.
+### ✨ Features Designed
 
-### Project Repository
-[View Project](./Pet-Bag-System)
+- Pet type validation
+- Boarding space availability checks
+- Pet and owner information collection
+- Special accommodations documentation
+- Grooming service selection
+- Boarding space assignment
+- Check-in confirmation
 
----
+### 🛠️ Design Methods
+
+- Pseudocode
+- Flowcharts
+- Object-Oriented Design
+- Requirements Analysis
+
+### 💡 Skills Demonstrated
+
+- Software Design
+- Problem-Solving
+- Process Modeling
+- OOP Principles
+- Technical Documentation
+- Java Application Planning
+
+### 🔗 View Project
+
 
 # 🌐 Web Development Journey
 
