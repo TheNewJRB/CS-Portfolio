@@ -163,6 +163,31 @@ and CSS3 while expanding my knowledge of JavaScript.
 
 ---
 
+## 💼 Web Development Business Journey
+
+I am currently developing the technical skills
+and professional experience necessary to establish
+my own web development business.
+
+My goal is to help small businesses, nonprofits,
+and churches build affordable, accessible,
+responsive, and user-friendly websites.
+
+### 🎯 Business Development Goals
+
+- Design and develop my business website
+- Build a professional web development portfolio
+- Create demonstration websites for small businesses
+- Develop church website templates
+- Strengthen responsive web design skills
+- Expand my JavaScript programming knowledge
+- Learn website deployment and maintenance
+
+### 🚀 Current Status
+
+Planning and developing my future web development
+business while completing my programming certificate
+and continuing independent web development projects.
 # 🚀 Professional Development
 
 I am continuously expanding my technical
