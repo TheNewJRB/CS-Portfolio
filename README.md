@@ -97,7 +97,6 @@ rescue animals and service animal reservations.
 
 ---
 
-[Pet BAG System Design](Pet-Bag-System)
 ## 4. Pet BAG System Design
 
 A software design project focused on planning
@@ -134,7 +133,8 @@ check-in workflow.
 - Technical Documentation
 - Java Application Planning
 
-### 🔗 View Project
+[Pet BAG System Design](Pet-Bag-System)
+
 
 
 # 🌐 Web Development Journey
